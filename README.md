@@ -1,5 +1,5 @@
 <div style="text-align: center">
-  <img width="100%" src="assets/2.png" />
+  <img width="100%" src="assets/v2.png" />
 </div>
 
 # Hey I'm Sarthak Meshram
