@@ -52,7 +52,6 @@ I care about infrastructure as code, observability, and cutting manual toil. I'm
 ### GitHub Stats
 
 <div style="display: flex; gap: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=SarthakMeshram&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true" alt="Sarthak's GitHub stats" style="width: 49%;"/>
   <img src="https://streak-stats.demolab.com?user=SarthakMeshram&theme=tokyonight&hide_border=true" alt="Sarthak's GitHub streak stats" style="width: 49%;"/>
 </div>
 
