@@ -21,6 +21,14 @@ I care about infrastructure as code, observability, and cutting manual toil. I'm
 
 ---
 
+### Currently
+
+- 🔧 Working on cloud infrastructure and automation on AWS
+- 🤖 Exploring AIOps for smarter monitoring and incident response
+- 📚 Deepening my Kubernetes and IaC practices
+
+---
+
 ### Languages and Tools
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px; background-color: #141414; padding: 10px; border-radius: 10px; box-shadow: 0 0 15px #00FFFF;">
