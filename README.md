@@ -12,7 +12,12 @@
 
 ### About Me
 
-I am a zealous and highly committed computer science student with a profound interest in software development, artificial intelligence, etc. I excel in tackling intricate problems and am perpetually seeking opportunities to expand my knowledge and expertise in the tech industry
+
+I'm a DevOps engineer who automates the path from code to production. My day-to-day work covers provisioning cloud infrastructure with Terraform and Ansible, containerizing services with Docker, running them on Kubernetes, and keeping delivery pipelines fast and repeatable.
+
+I care about infrastructure as code, observability, and cutting manual toil. I'm now exploring AIOps: using machine learning to detect anomalies, reduce alert noise, and speed up incident response.
+
+📍 Nagpur, India
 
 ---
 
