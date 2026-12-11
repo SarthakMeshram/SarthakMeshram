@@ -4,9 +4,9 @@
 
 # Hey I'm Sarthak Meshram
 
-🎓 **As a student at ACET, I am pursuing a bachelor's degree in CSE**
+⚙️ **DevOps Engineer building reliable, automated cloud infrastructure**
 
-🌟 **Aspiring Software Developer passionate about building impactful software solutions**
+☁️ **AWS · Kubernetes · Terraform · CI/CD · Observability · AIOps**
 
 ---
 
